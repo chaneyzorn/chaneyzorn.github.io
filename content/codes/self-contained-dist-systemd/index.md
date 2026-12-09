@@ -1,8 +1,8 @@
 ---
 title: 把 systemd 当作容器运行时
-date: 2026-12-08T16:56:33+08:00
+date: 2026-12-10T01:01:08+08:00
 isCJKLanguage: true
-draft: true
+draft: false
 tags:
   - systemd
   - rootfs
