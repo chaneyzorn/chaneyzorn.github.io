@@ -3,5 +3,6 @@ public/
 resources/
 .rumdl_cache/
 references/
+.obsidian/
 
 .DS_Store
