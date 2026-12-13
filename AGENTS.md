@@ -6,7 +6,7 @@
 
 ## 技术栈与环境
 
-- Hugo **extended** 版，CI 使用 `0.160.1`（见 `.github/workflows/hugo.yaml`），本地版本应尽量一致
+- Hugo **extended** 版，CI 使用 `0.168.0`（见 `.github/workflows/hugo.yaml`），本地版本应尽量一致
 - 需要 Dart Sass（PaperMod 主题编译资源用）
 - 主题通过 **git submodule** 挂载在 `themes/PaperMod`，克隆后必须执行：
 
@@ -42,6 +42,8 @@ markdown lint 使用 [rumdl](https://github.com/rvben/rumdl)，配置在 `rumdl.
 - `content/codes/` — 技术类文章
 - `archetypes/default.md` — 新文章的 front matter 模板
 - `layouts/_default/rss.xml` — 对主题 RSS 模板的自定义覆盖
+- `layouts/baseof.html` — 覆盖主题基础 HTML 模板，使用新版 Hugo 的 `.Language.Direction`（主题升级时需人工同步）
+- `layouts/_partials/templates/opengraph.html` — 覆盖主题 Open Graph 模板，使用新版 Hugo 的 `.Language.Locale`（主题升级时需人工同步）
 - `layouts/_partials/header.html` — 覆盖主题头部模板：菜单图标（`.Pre`）移出 `span.active`，使当前页高亮只包文字（主题升级时需人工同步）
 - `layouts/_partials/extend_footer.html` — 主题的自定义注入点：窄屏滚动方向感知的导航自动显隐 JS（配合 accent.css 的 `.scroll-down` 规则）、Mermaid 按需加载与点击放大模态层、正文图片点击放大模态层（两套模态层样式在 accent.css，Esc 关闭依赖模态层的 `tabindex="-1"`）
 - `assets/css/extended/accent.css` — 自定义设计系统（配色/字体/导航/列表等），PaperMod 会在主题样式之后自动加载
