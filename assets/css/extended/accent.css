@@ -957,7 +957,7 @@ details.toc summary:hover .title {
     }
 
     .main:has(.post-single-wrapper[data-toc="expanded"]) {
-        max-width: calc(var(--main-width) + 180px + 24px + var(--gap) * 2);
+        max-width: calc(var(--main-width) + 280px + 24px + var(--gap) * 2);
     }
 
     .post-single-wrapper {
@@ -1018,7 +1018,7 @@ details.toc summary:hover .title {
 
     /* 展开状态：按钮着色示意"已开启" */
     .post-single-wrapper[data-toc="expanded"] .toc-toggle {
-        left: calc((100vw - var(--main-width) - 180px - 24px - var(--gap) * 2) / 2 - 56px);
+        left: calc((100vw - var(--main-width) - 280px - 24px - var(--gap) * 2) / 2 - 56px);
         color: var(--accent);
         border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
         background: color-mix(in srgb, var(--accent) 8%, transparent);
@@ -1047,13 +1047,13 @@ details.toc summary:hover .title {
     }
 
     .post-single-wrapper[data-toc="expanded"] .toc-sidebar {
-        width: 180px;
-        max-width: 180px;
+        width: 280px;
+        max-width: 280px;
         margin-right: 24px;
     }
 
     .toc {
-        width: 180px;
+        width: 280px;
         flex: 0 0 auto;
         padding-top: 8px;
         opacity: 0;
