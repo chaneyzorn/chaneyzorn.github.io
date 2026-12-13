@@ -1,5 +1,6 @@
 ---
 title: 把 systemd 当作容器运行时
+url: "/codes/self-contained-dist-systemd/"
 date: 2026-12-10T01:01:08+08:00
 isCJKLanguage: true
 draft: false
@@ -17,7 +18,7 @@ tags:
 
 客户那边的环境通常是网络隔离的，而且发行版、CPU 架构五花八门，如果让部署工具先自己携带一份 docker 软件包，需要覆盖多种版本：`(ubuntu22/24 + oe22/24 + kylin v10/11)` x `(x86_64 + aarch64)` = 12。需要为 12 种组合各准备一份 docker 离线包，维护成本过高；我希望交付物至少与发行版无关。
 
-之前我记录过一篇类似的自包含分发笔记《[检查工具的自包含分发](../self-contained-dist-tools/)》，它一开始就考虑了避免容器依赖，没有采用容器打包，而是用 Python [zipapp](https://docs.python.org/zh-cn/3/library/zipapp.html) 打包，这种做法只适用于纯 Python 技术栈的项目。
+之前我记录过一篇类似的自包含分发笔记《[检查工具的自包含分发](/codes/self-contained-dist-tools/)》，它一开始就考虑了避免容器依赖，没有采用容器打包，而是用 Python [zipapp](https://docs.python.org/zh-cn/3/library/zipapp.html) 打包，这种做法只适用于纯 Python 技术栈的项目。
 
 这个部署工具选择了容器打包，因此也需要解决容器自身的自包含分发问题。
 

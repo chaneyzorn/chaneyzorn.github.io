@@ -1,5 +1,6 @@
 ---
 title: "使用 PVE 虚拟机部署 3 节点 Kubernetes 集群"
+url: "/codes/deploy-k8s-on-pve/"
 date: 2026-07-21T15:27:16+08:00
 isCJKLanguage: true
 draft: false

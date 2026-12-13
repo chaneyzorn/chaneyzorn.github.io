@@ -1,5 +1,6 @@
 ---
 title: "Go 微服务选型杂谈"
+url: "/codes/go-microservice-notes/"
 date: 2026-08-10T20:10:00+08:00
 isCJKLanguage: true
 draft: false

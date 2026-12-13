@@ -1,5 +1,6 @@
 ---
 title: "检查工具的自包含分发"
+url: "/codes/self-contained-dist-tools/"
 date: 2026-09-06T21:19:33+08:00
 isCJKLanguage: true
 draft: false

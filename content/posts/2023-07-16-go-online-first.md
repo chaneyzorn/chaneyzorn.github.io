@@ -1,5 +1,6 @@
 ---
 title: "先上线再说"
+url: "/posts/go-online-first/"
 date: 2023-07-16T17:10:00+08:00
 isCJKLanguage: true
 draft: false

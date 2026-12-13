@@ -1,5 +1,6 @@
 ---
 title: 用 k8s 原生机制实现后端能力
+url: "/codes/kubernetes-native-backend/"
 date: 2026-12-13T16:19:38+08:00
 isCJKLanguage: true
 draft: false

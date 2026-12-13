@@ -1,5 +1,6 @@
 ---
 title: "AdGuard DNS 与 systemd-resolved"
+url: "/codes/adguard-dns-systemd-resolved/"
 date: 2024-12-24T14:37:03+08:00
 isCJKLanguage: true
 draft: false

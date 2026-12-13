@@ -1,5 +1,6 @@
 ---
 title: "多实例启动的 bootstrap 并发问题：从悲观锁到 upsert"
+url: "/codes/bootstrap-seeding-concurrency/"
 date: 2026-07-25T14:28:48+08:00
 isCJKLanguage: true
 draft: false

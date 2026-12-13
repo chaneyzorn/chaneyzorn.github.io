@@ -1,5 +1,6 @@
 ---
 title: "私有化交付的 License 机制设计"
+url: "/codes/private-license-design/"
 date: 2026-08-23T21:53:49+08:00
 isCJKLanguage: true
 draft: false

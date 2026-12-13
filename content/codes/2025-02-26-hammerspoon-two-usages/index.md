@@ -1,5 +1,6 @@
 ---
 title: "macOS 上 Hammerspoon 应用两则"
+url: "/codes/hammerspoon-two-usages/"
 date: 2025-02-26T14:16:03+08:00
 isCJKLanguage: true
 draft: false

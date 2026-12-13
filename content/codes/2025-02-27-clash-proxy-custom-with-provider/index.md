@@ -1,5 +1,6 @@
 ---
 title: "Clash 广告过滤规则配置"
+url: "/codes/clash-proxy-custom-with-provider/"
 date: 2025-02-27T16:16:03+08:00
 isCJKLanguage: true
 draft: false

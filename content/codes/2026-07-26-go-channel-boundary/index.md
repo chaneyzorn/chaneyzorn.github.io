@@ -1,5 +1,6 @@
 ---
 title: "Go Channel 的边界行为"
+url: "/codes/go-channel-boundary/"
 date: 2026-07-26T10:50:39+08:00
 isCJKLanguage: true
 draft: false

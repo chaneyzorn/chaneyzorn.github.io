@@ -1,12 +1,13 @@
 ---
 title: "Homelab k8s 上的 Argo CD GitOps 实践"
+url: "/codes/argo-cd-gitops-homelab/"
 date: 2026-08-30T00:00:00+08:00
 isCJKLanguage: true
 draft: false
 tags: ["kubernetes", "argocd", "gitops", "homelab"]
 ---
 
-我的 homelab 有一个[使用 PVE 虚拟机部署的 3 节点 k8s 集群]({{< relref "codes/deploy-k8s-on-pve" >}})。我希望用一个 Git 仓库作为这个集群期望状态的唯一来源：所有基础设施变更先经过 review 提交到仓库，再由 Argo CD（CD 即 Continuous Delivery，持续交付）自动同步到集群。
+我的 homelab 有一个[使用 PVE 虚拟机部署的 3 节点 k8s 集群](/codes/deploy-k8s-on-pve/)。我希望用一个 Git 仓库作为这个集群期望状态的唯一来源：所有基础设施变更先经过 review 提交到仓库，再由 Argo CD（CD 即 Continuous Delivery，持续交付）自动同步到集群。
 
 这篇文章记录我选择 Argo CD 的考量、落地时的仓库结构，以及实践中遇到的几类典型问题。
 
