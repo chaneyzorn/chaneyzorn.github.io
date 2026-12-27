@@ -2,3 +2,6 @@
 # 中文博客行长普遍超过 80 字符，MD013 无实际意义，关闭
 [global]
 disable = ["MD013"]
+
+[MD033]
+allowed-elements = ["br"]
